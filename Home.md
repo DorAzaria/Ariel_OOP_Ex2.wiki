@@ -1,45 +1,44 @@
-
-# Gameplay
-![](https://i.ibb.co/vXpwfNC/gameplay.png)
-
-| Pikachu - [1-5] Points  | Charizard - [6-9] Points| Mewtwo - [10-15] Points|
-| ------------- | ------------- | ------------- |
-| ![](https://images.gameinfo.io/pokemon/256/025-01.png)  | ![](https://images.gameinfo.io/pokemon/256/006-00.png)  | ![](https://images.gameinfo.io/pokemon/256/150-00.png)|
+![](https://i.ibb.co/x7TTXrN/pokemon-Header.jpg)
 
 # Player Stats
 ![](https://www.pokecommunity.com/customavatars/avatar514181_2.gif)
-* Speed
-* Number of Points
-* Location
-* Next Move
+* Speed - [1-5]. 
+* Number of Points - the amount of points is calculated by the values of the Pokemons that the agent caught. 
+* Location - the current location of the agent in the arena.
+* Next Move - the next act of the agent. 
 
-# Our Grades
-
-| Level  | Grade | Moves |
+| Pikachu - 5 Points  | Charizard - [6-10] Points| Mewtwo - [11-15] Points|
 | ------------- | ------------- | ------------- |
-| 0  | 147  | 295  |
-| 1  | 579  | 590  |
-| 2  | 272  | 296  |
-| 3  | 772  | 594  |
-| 4  | 238  | 298  |
-| 5  | 633  | 593  |
-| 6  | 79   | 297  |
-| 7  | 424  | 593  |
-| 8  | 125  | 293  |
-| 9  | 428  | 590  |
-| 10 | 90   | 295  |
-| 11 | 1852 | 587  |
-| 12 | 66   | 296  |
-| 13 | 387  | 590  |
-| 14 | 130  | 295  |
-| 15 | 302  | 591  |
-| 16 | 241  | 295  |
-| 17 | 1084 | 588  |
-| 18 | 40   | 295  |
-| 19 | 368  | 592  |
-| 20 | 184  | 294  |
-| 21 | 327  | 592  |
-| 22 | 205  | 295  |
-| 23 | 1376 | 591  |
+| ![](https://images.gameinfo.io/pokemon/256/025-01.png)  | ![](https://images.gameinfo.io/pokemon/256/006-00.png)  | ![](https://images.gameinfo.io/pokemon/256/150-00.png)|
 
-# MORE DETAILS TBA
+![](https://i.ibb.co/0FnhjnW/pokemon-Header3.jpg)
+
+To run this game please enter: 
+`java -jar Ex2.jar ID Level_Number ` ( not ready yet!)
+## MORE DETAILS ABOUT JAR NEED TO BE ADDED ASAP!..
+
+![](https://i.ibb.co/ZhZFqqP/login.jpg)
+* Enter your ID number.
+* Enter the level you wish to play [0-23].
+* Done!, you are in the game!, time is running!.
+
+![](https://i.ibb.co/NWWSmG3/pokemon-Header2.jpg)
+| Level  | Grade | Moves |...........   | Level  | Grade | Moves |
+| ------------- | ------------- |------------- | ------------- | ------------- | ------------- | ------------- |
+| 0  | 147  | 295  |          | 12 | 66   | 296  |
+| 1  | 579  | 590  |          | 13 | 387  | 590  |
+| 2  | 272  | 296  |          | 14 | 130  | 295  |
+| 3  | 772  | 594  |          | 15 | 302  | 591  |
+| 4  | 238  | 298  |          | 16 | 241  | 295  |
+| 5  | 633  | 593  |          | 17 | 1084 | 588  |
+| 6  | 79   | 297  |          | 18 | 40   | 295  |
+| 7  | 424  | 593  |          | 19 | 368  | 592  |
+| 8  | 125  | 293  |          | 20 | 184  | 294  |
+| 9  | 428  | 590  |          | 21 | 327  | 592  |
+| 10 | 90   | 295  |          | 22 | 205  | 295  |
+| 11 | 1852 | 587  |          | 23 | 1376 | 591  |
+
+![](https://i.ibb.co/CWYhJvf/pokemon-Header4.jpg)
+
+|  ![](https://i.ibb.co/vXpwfNC/gameplay.png) | ![](https://i.ibb.co/Fh4FByH/S.png)| 
+| ------------- | ------------- |
