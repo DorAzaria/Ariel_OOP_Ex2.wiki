@@ -2,14 +2,18 @@
 
 # Player Stats
 ![](https://www.pokecommunity.com/customavatars/avatar514181_2.gif)
-* Speed - [1-5]. 
-* Number of Points - the amount of points is calculated by the values of the Pokemons that the agent caught. 
-* Location - the current location of the agent in the arena.
-* Next Move - the next act of the agent. 
+| Skill | Details|
+| ------------- | ------------- | 
+|Speed  | [1-5] options | 
+|Number of Points| the amount of points is calculated by the values of the Pokemons that the agent caught. |
+|Location |  the current location of the agent in the arena.|
+|Next Move | the next act of the agent. |
+
+# Pokemons
 
 | Pikachu - 5 Points  | Charizard - [6-10] Points| Mewtwo - [11-15] Points|
 | ------------- | ------------- | ------------- |
-| ![](https://images.gameinfo.io/pokemon/256/025-01.png)  | ![](https://images.gameinfo.io/pokemon/256/006-00.png)  | ![](https://images.gameinfo.io/pokemon/256/150-00.png)|
+| <img width="170" height="150" src="https://github.com/DorAzaria/Ariel_OOP_Ex2/blob/master/resource/pikachu.gif?raw=true">| <img width="170" height="180" src="https://github.com/DorAzaria/Ariel_OOP_Ex2/blob/master/resource/charizard.gif?raw=true">| <img width="170" height="170" src="https://github.com/DorAzaria/Ariel_OOP_Ex2/blob/master/resource/mewtwo.gif?raw=true">|
 
 ![](https://i.ibb.co/0FnhjnW/pokemon-Header3.jpg)
 
